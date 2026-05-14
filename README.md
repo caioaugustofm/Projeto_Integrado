@@ -126,18 +126,6 @@ NVIC_SystemReset();
 | `AtualizarDisplay()` | Atualização da senha no display |
 | `AtualizarAlunos()` | Atualização do número de alunos |
 
-Estrutura do Código
-
-Principais Funções
-
-ProcessarBotoes() | Controle da senha
-ProcessarAlunos()| Cadastro da turma 
-Presenca() | Registro de presença 
-saida() | Controle de saída 
-encerrar() | Relatório final 
-AtualizarDisplay() | Atualização da senha no display 
-AtualizarAlunos() | Atualização do número de alunos 
-
 Controle por Botões
 
 Toda a navegação foi feita utilizando apenas 4 botões físicos, simulando um sistema embarcado simples e funcional.
