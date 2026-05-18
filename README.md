@@ -1,6 +1,6 @@
 # Projeto_Integrado
 Projeto integrado dos alunos Caio Augusto e Pedro Otávio da turma 34DS.
-Segue link para o vídeo no YouTube: https://youtu.be/bAFoAWg2Zs0.
+Segue link para o vídeo no YouTube: https://youtu.be/eK45AAYreF4
 
 # Sobre o Projeto
 
